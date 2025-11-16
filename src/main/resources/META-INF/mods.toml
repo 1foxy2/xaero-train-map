@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="mit"
+
+[[mods]]
+modId="xaerotrainmap"
+version="1.0.0"
+displayName="Xaero Train Map"
+description='''Adds train map to xaero's world map just like in journey map'''
+authors="1Foxy2"
+displayURL="https://modrinth.com/project/xaero-train-map"
+issueTrackerURL="https://github.com/1foxy2/xaero-train-map/issues"
+
+[[mixins]]
+config="xaerotrainmap.mixins.json"
+
+[[dependencies.xaerotrainmap]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.xaerotrainmap]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.xaerotrainmap]]
+    modId="xaeroworldmap"
+    mandatory=true
+    versionRange="[1,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.xaerotrainmap]]
+    modId="create"
+    mandatory=true
+    versionRange="[0.5.1,)"
+    ordering="NONE"
+    side="CLIENT"

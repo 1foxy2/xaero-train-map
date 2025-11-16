@@ -15,7 +15,7 @@ import net.minecraft.client.renderer.Rect2i;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FormattedText;
 import net.minecraft.util.Mth;
-import net.neoforged.neoforge.client.event.InputEvent.MouseButton.Pre;
+import net.minecraftforge.client.event.InputEvent.MouseButton.Pre;
 import xaero.map.gui.GuiMap;
 
 import java.util.List;
